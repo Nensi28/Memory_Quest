@@ -1,4 +1,4 @@
-# Memory Quest — 100 Levels Edition
+# Memory Quest
 
 Simple Python memory-matching game built with Tkinter.
 
